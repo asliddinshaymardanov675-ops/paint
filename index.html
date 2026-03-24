@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Drawing App</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="tools">
+
+<h3>Shapes</h3>
+
+<label>
+<input type="radio" name="shape" value="rectangle">
+<i class="fa-regular fa-square"></i> Rectangle
+</label>
+
+<label>
+<input type="radio" name="shape" value="circle">
+<i class="fa-regular fa-circle"></i> Circle
+</label>
+
+<label>
+<input type="radio" name="shape" value="triangle">
+<i class="fa-solid fa-play"></i> Triangle
+</label>
+
+<label>
+<input type="checkbox" id="fillColor"> Fill color
+</label>
+
+
+<h3>Options</h3>
+
+<button id="brush">
+<i class="fa-solid fa-paintbrush"></i> Brush
+</button>
+
+<button id="eraser">
+<i class="fa-solid fa-eraser"></i> Eraser
+</button>
+
+<input type="range" id="sizeSlider" min="1" max="40" value="5">
+
+
+<h3>Colors</h3>
+
+<div class="colors">
+<span class="color" style="background:#fff"></span>
+<span class="color" style="background:black"></span>
+<span class="color" style="background:red"></span>
+<span class="color" style="background:limegreen"></span>
+<span class="color" style="background:magenta"></span>
+</div>
+
+<button id="clearCanvas" class="clear">
+Clear Canvas
+</button>
+
+<button id="saveImg" class="save">
+Save As Image
+</button>
+
+</div>
+
+
+<canvas id="canvas"></canvas>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
